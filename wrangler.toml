@@ -1,0 +1,8 @@
+name = "nvc-coach-backend"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# ANTHROPIC_API_KEY is set as a secret, not here — see README.
+# Optional: override the model without redeploying code.
+[vars]
+ANTHROPIC_MODEL = "claude-sonnet-5"
